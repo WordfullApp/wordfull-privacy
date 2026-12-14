@@ -4,6 +4,7 @@ Privacy policy and support page for the Wordfull iOS app, published with GitHub 
 
 - `index.html`: the privacy policy (App Store Connect privacy policy URL)
 - `support.html`: the support page (App Store Connect support URL)
+- `about.html`: the app's marketing page (App Store Connect marketing URL)
 - `style.css`: shared styles, light and dark
 
 Publish: Settings → Pages → Deploy from a branch → `main`, `/ (root)`.
